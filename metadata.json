@@ -1,0 +1,8 @@
+{
+  "name": "Wayfare Ledger",
+  "description": "A trip planning budget calculator with intuitive expense entry, group split tracking, and instant sharing via WhatsApp, email, and print.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
